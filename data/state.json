@@ -360,7 +360,11 @@
     "lever:sprinto:5ca7f8de-8ff6-4738-8ef7-c8308a3095fc": {
       "first_seen_at": "2026-11-26T19:22:22Z",
       "published_at": "2026-11-26T12:45:09Z"
+    },
+    "ashby:vanta:f838a661-b40f-4830-b063-5b54c7a1061b": {
+      "first_seen_at": "2026-12-02T21:34:35Z",
+      "published_at": "2026-12-02T15:28:25Z"
     }
   },
-  "last_heartbeat_date": "2026-12-01"
+  "last_heartbeat_date": "2026-12-02"
 }
