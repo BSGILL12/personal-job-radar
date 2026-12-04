@@ -364,6 +364,14 @@
     "ashby:vanta:f838a661-b40f-4830-b063-5b54c7a1061b": {
       "first_seen_at": "2026-12-02T21:34:35Z",
       "published_at": "2026-12-02T15:28:25Z"
+    },
+    "ashby:vanta:7bdf410b-882e-4795-844b-44bc751a3ab2": {
+      "first_seen_at": "2026-12-04T19:28:05Z",
+      "published_at": "2026-12-04T14:40:40Z"
+    },
+    "ashby:vanta:034d22e8-523e-4bc8-b6b4-13df39e2ea54": {
+      "first_seen_at": "2026-12-04T19:28:05Z",
+      "published_at": "2026-12-04T16:10:45Z"
     }
   },
   "last_heartbeat_date": "2026-12-04"
