@@ -380,6 +380,14 @@
     "ashby:vanta:476caa4e-f5f5-4d49-8fd8-c9c6487ef97d": {
       "first_seen_at": "2026-12-10T05:53:25Z",
       "published_at": "2026-12-09T15:48:02Z"
+    },
+    "lever:sprinto:ee4bc6df-2ada-447e-a407-904a3ef0cb9a": {
+      "first_seen_at": "2026-12-10T22:03:04Z",
+      "published_at": "2022-01-18T13:37:10Z"
+    },
+    "ashby:vanta:22975e54-0b39-4fda-8a29-94269ef485b0": {
+      "first_seen_at": "2026-12-10T22:03:04Z",
+      "published_at": "2026-12-10T17:09:57Z"
     }
   },
   "last_heartbeat_date": "2026-12-10"
