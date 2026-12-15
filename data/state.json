@@ -396,7 +396,11 @@
     "lever:sprinto:dac47af7-e54d-4f0d-ac5e-0694617f9146": {
       "first_seen_at": "2026-12-14T13:59:24Z",
       "published_at": "2026-12-14T03:39:18Z"
+    },
+    "lever:sprinto:71158459-781d-43bd-984c-f16af3b503fa": {
+      "first_seen_at": "2026-12-15T11:21:08Z",
+      "published_at": "2026-02-10T08:33:23Z"
     }
   },
-  "last_heartbeat_date": "2026-12-14"
+  "last_heartbeat_date": "2026-12-15"
 }
