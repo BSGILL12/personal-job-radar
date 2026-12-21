@@ -428,6 +428,22 @@
     "lever:sprinto:87917894-f1b7-4921-93aa-d28129783a63": {
       "first_seen_at": "2026-12-20T12:54:25Z",
       "published_at": "2026-12-20T06:56:45Z"
+    },
+    "lever:sprinto:df239794-f52f-4aa3-beec-b02a35002f0b": {
+      "first_seen_at": "2026-12-21T13:17:19Z",
+      "published_at": "2026-12-21T11:01:54Z"
+    },
+    "lever:sprinto:83ef80b1-c6ef-40fa-960c-0939fbab72de": {
+      "first_seen_at": "2026-12-21T13:17:19Z",
+      "published_at": "2026-12-21T11:45:23Z"
+    },
+    "ashby:vanta:988bc3ad-5136-4b64-88dc-b3c75029d8f9": {
+      "first_seen_at": "2026-12-21T13:17:19Z",
+      "published_at": "2026-12-21T10:54:00Z"
+    },
+    "ashby:vanta:54f9eeea-6a2f-4998-bc6d-b33abd164307": {
+      "first_seen_at": "2026-12-21T13:17:19Z",
+      "published_at": "2026-12-21T10:56:00Z"
     }
   },
   "last_heartbeat_date": "2026-12-21"
