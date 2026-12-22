@@ -444,7 +444,11 @@
     "ashby:vanta:54f9eeea-6a2f-4998-bc6d-b33abd164307": {
       "first_seen_at": "2026-12-21T13:17:19Z",
       "published_at": "2026-12-21T10:56:00Z"
+    },
+    "ashby:vanta:bb62ef77-e4d4-4930-93b2-da6359730b93": {
+      "first_seen_at": "2026-12-22T02:54:21Z",
+      "published_at": "2026-12-21T21:44:23Z"
     }
   },
-  "last_heartbeat_date": "2026-12-21"
+  "last_heartbeat_date": "2026-12-22"
 }
